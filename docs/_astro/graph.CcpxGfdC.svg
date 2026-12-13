@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="500" viewBox="0 0 1000 500">
+<rect width="1000" height="500" fill="#1e1e1e"/>
+<g font-family="Inter, sans-serif" font-size="26" fill="#ededed">
+<rect x="40" y="150" width="300" height="200" rx="12" fill="#333" stroke="#8cd472" stroke-width="3"/><text x="70" y="200">On Ready</text>
+<rect x="400" y="150" width="260" height="200" rx="12" fill="#333" stroke="#49a2cd" stroke-width="3"/><text x="430" y="200">Print</text>
+<rect x="720" y="150" width="240" height="200" rx="12" fill="#333" stroke="#49a2cd" stroke-width="3"/><text x="750" y="200">Set Visible</text>
+</g>
+<path d="M340 250 H400 M660 250 H720" stroke="#a6a6a6" stroke-width="4"/>
+<text x="500" y="460" text-anchor="middle" font-family="Inter, sans-serif" font-size="24" fill="#a6a6a6">PLACEHOLDER · logic graph screenshot</text>
+</svg>

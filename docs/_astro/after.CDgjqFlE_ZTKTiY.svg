@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<rect width="1280" height="720" fill="#2b4452"/>
+<g fill="none" stroke="#49a2cd" stroke-opacity=".35" stroke-width="3">
+<ellipse cx="640" cy="360" rx="260" ry="260"/><ellipse cx="640" cy="360" rx="130" ry="260"/><line x1="640" y1="100" x2="640" y2="620"/><line x1="380" y1="360" x2="900" y2="360"/>
+</g>
+<text x="640" y="680" text-anchor="middle" font-family="Inter, sans-serif" font-size="34" fill="#ededed">PLACEHOLDER · after capture</text>
+</svg>
