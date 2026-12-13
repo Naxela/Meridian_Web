@@ -1,0 +1,357 @@
+<!DOCTYPE html><html lang="en" dir="ltr" data-theme="dark" data-has-toc data-has-sidebar data-astro-cid-g5ptsecz><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>Visual logic nodes | Meridian</title><link rel="canonical" href="https://naxela.github.io/Meridian_Web/docs/manual/logic/logic-nodes/"/><link rel="sitemap" href="/Meridian_Web/docs/sitemap-index.xml"/><link rel="shortcut icon" href="/Meridian_Web/docs/favicon.svg" type="image/svg+xml"/><meta name="generator" content="Astro v7.4.12"/><meta name="generator" content="Starlight v0.43.1"/><meta property="og:title" content="Visual logic nodes"/><meta property="og:type" content="article"/><meta property="og:url" content="https://naxela.github.io/Meridian_Web/docs/manual/logic/logic-nodes/"/><meta property="og:locale" content="en"/><meta property="og:description" content="Meridian bridges Blender and Godot: export scenes, lights, materials and visual logic into Godot 4."/><meta property="og:site_name" content="Meridian"/><meta name="twitter:card" content="summary_large_image"/><meta name="description" content="Meridian bridges Blender and Godot: export scenes, lights, materials and visual logic into Godot 4."/><script>
+	document.documentElement.dataset.theme = 'dark';
+</script><link rel="stylesheet" href="/Meridian_Web/docs/_astro/print.C9eyqPGL.css" media="print"><link rel="stylesheet" href="/Meridian_Web/docs/_astro/common.D7394jSX.css"><style>@layer starlight.components.icon{svg[data-astro-cid-hkc32dio]{color:var(--sl-icon-color);font-size:var(--sl-icon-size,1em);width:1em;height:1em;overflow:visible}}
+</style><script type="module" src="/Meridian_Web/docs/_astro/page.cNngjUgL.js"></script><style>.mx-badges[data-astro-cid-slt3mjpw]{flex-wrap:wrap;gap:.5rem;margin-block:.5rem 1.5rem;display:flex}.mx-badge[data-astro-cid-slt3mjpw]{border:1px solid var(--mx-border);color:var(--mx-text-muted);border-radius:var(--mx-radius-pill);padding:.125rem .625rem;font-size:.8125rem;line-height:1.125rem}.mx-badge--blender[data-astro-cid-slt3mjpw]{border-color:var(--mx-lives-blender);color:var(--mx-lives-blender)}.mx-badge--godot[data-astro-cid-slt3mjpw]{border-color:var(--mx-lives-godot);color:var(--mx-lives-godot)}
+</style><style>.mx-callout[data-astro-cid-q2ml7llr]{--c:var(--mx-callout-note);border-inline-start:3px solid var(--c);color:var(--mx-text);border-radius:0;margin-block:1rem;padding:.75rem 1rem;position:relative}.mx-callout[data-astro-cid-q2ml7llr]:before{content:"";background:var(--c);opacity:.1;pointer-events:none;position:absolute;inset:0}.mx-callout--note[data-astro-cid-q2ml7llr]:before{background:var(--mx-accent-tint);opacity:1}.mx-callout--tip[data-astro-cid-q2ml7llr]{--c:var(--mx-callout-tip)}.mx-callout--caution[data-astro-cid-q2ml7llr]{--c:var(--mx-callout-caution)}.mx-callout--danger[data-astro-cid-q2ml7llr]{--c:var(--mx-callout-danger)}.mx-callout--limit[data-astro-cid-q2ml7llr]{--c:var(--mx-callout-limit)}.mx-callout__label[data-astro-cid-q2ml7llr]{color:var(--c);margin:0 0 .25rem;font-weight:600;position:relative}.mx-callout__body[data-astro-cid-q2ml7llr]{position:relative}.mx-callout__body[data-astro-cid-q2ml7llr]>:first-child{margin-top:0}.mx-callout__body[data-astro-cid-q2ml7llr]>:last-child{margin-bottom:0}
+</style></head><body data-astro-cid-g5ptsecz><a class="sl-skip-link" href="#_top" data-astro-cid-qb7clj6f>Skip to content</a><div class="page sl-flex" data-astro-cid-yntsjkba><header class="header" data-astro-cid-yntsjkba><div class="header" data-astro-cid-by6fddyj><div class="title-wrapper sl-flex" data-astro-cid-by6fddyj><a href="/Meridian_Web/docs/" class="site-title sl-flex" data-astro-cid-6rvad3va><img alt="Meridian" src="/Meridian_Web/docs/_astro/meridian-wordmark.BRjmGEaD.png" width="353" height="50" data-astro-cid-6rvad3va><span class="sr-only" translate="no" data-astro-cid-6rvad3va>Meridian</span></a></div><div class="sl-flex print:hidden" data-astro-cid-by6fddyj><site-search data-translations="{&quot;placeholder&quot;:&quot;Search&quot;}" data-astro-cid-b5kgnn7o="true"><button data-open-modal disabled aria-label="Search" aria-keyshortcuts="Control+K" data-astro-cid-b5kgnn7o><svg data-astro-cid-b5kgnn7o="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M21.71 20.29 18 16.61A9 9 0 1 0 16.61 18l3.68 3.68a.999.999 0 0 0 1.42 0 1 1 0 0 0 0-1.39ZM11 18a7 7 0 1 1 0-14 7 7 0 0 1 0 14Z"/></svg><span class="sl-hidden md:sl-block" aria-hidden="true" data-astro-cid-b5kgnn7o>Search</span><kbd class="sl-hidden md:sl-flex" style="display: none" data-astro-cid-b5kgnn7o><kbd data-astro-cid-b5kgnn7o>Ctrl</kbd><kbd data-astro-cid-b5kgnn7o>K</kbd></kbd></button><dialog style="padding: 0" aria-label="Search" data-astro-cid-b5kgnn7o><div class="dialog-frame sl-flex" data-astro-cid-b5kgnn7o><button data-close-modal class="sl-flex md:sl-hidden" data-astro-cid-b5kgnn7o>Cancel</button><div class="search-container" data-astro-cid-b5kgnn7o><div id="starlight__search" data-astro-cid-b5kgnn7o></div></div></div></dialog></site-search><script>
+	(() => {
+		const openBtn = document.querySelector('button[data-open-modal]');
+		const shortcut = openBtn?.querySelector('kbd');
+		if (!openBtn || !(shortcut instanceof HTMLElement)) return;
+		const platformKey = shortcut.querySelector('kbd');
+		if (platformKey && /(Mac|iPhone|iPod|iPad)/i.test(navigator.platform)) {
+			platformKey.textContent = '⌘';
+			openBtn.setAttribute('aria-keyshortcuts', 'Meta+K');
+		}
+		shortcut.style.display = '';
+	})();
+</script><script type="module" src="/Meridian_Web/docs/_astro/Search.astro_astro_type_script_index_0_lang.bv_o0XNx.js"></script></div><div class="sl-hidden md:sl-flex print:hidden right-group" data-astro-cid-by6fddyj><div class="sl-flex social-icons" data-astro-cid-by6fddyj><nav class="mx-nav" aria-label="Meridian" data-astro-cid-3i77q2k6><a href="https://naxela.github.io/Meridian_Web/#features" data-astro-cid-3i77q2k6>Features</a><a href="https://naxela.github.io/Meridian_Web/#showcase" data-astro-cid-3i77q2k6>Showcase</a><a href="https://patreon.com/naxela" target="_blank" rel="noopener" data-astro-cid-3i77q2k6>Support</a><a href="https://naxela.github.io/Meridian_Web/#download" class="mx-btn-small" data-astro-cid-3i77q2k6>Download</a></nav></div><script type="module">var e=class extends HTMLElement{constructor(){super();let e=this.querySelector(`select`);e&&(e.addEventListener(`change`,e=>{e.currentTarget instanceof HTMLSelectElement&&(window.location.pathname=e.currentTarget.value)}),window.addEventListener(`pageshow`,t=>{if(!t.persisted)return;let n=e.querySelector(`option[selected]`)?.index;n!==e.selectedIndex&&(e.selectedIndex=n??0)}))}};customElements.define(`starlight-lang-select`,e);</script></div></div></header><nav class="sidebar print:hidden" aria-label="Main" data-astro-cid-yntsjkba><button popovertarget="starlight__sidebar" class="sl-menu-button sl-flex md:sl-hidden print:hidden" data-astro-cid-r2osgdlg><svg class="open-menu" data-astro-cid-r2osgdlg="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M3 8h18a1 1 0 1 0 0-2H3a1 1 0 0 0 0 2Zm18 8H3a1 1 0 0 0 0 2h18a1 1 0 0 0 0-2Zm0-5H3a1 1 0 0 0 0 2h18a1 1 0 0 0 0-2Z"/></svg><svg class="close-menu" data-astro-cid-r2osgdlg="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="m13.41 12 6.3-6.29a1.004 1.004 0 1 0-1.42-1.42L12 10.59l-6.29-6.3a1.004 1.004 0 0 0-1.42 1.42l6.3 6.29-6.3 6.29a1 1 0 0 0 0 1.42.998.998 0 0 0 1.42 0l6.29-6.3 6.29 6.3a.999.999 0 0 0 1.42 0 1 1 0 0 0 0-1.42L13.41 12Z"/></svg><span class="sr-only" data-astro-cid-r2osgdlg>Menu</span></button><script type="module">var e=class extends HTMLElement{constructor(){super();let e=matchMedia(`(min-width: 50em)`),t=()=>{this.popover=e.matches?null:`auto`};t(),e.addEventListener(`change`,()=>t()),this.addEventListener(`toggle`,({newState:e})=>this.trapFocus(e===`open`))}trapFocus(e){document.querySelectorAll(`.main-frame, .sl-skip-link`).forEach(t=>{t.toggleAttribute(`inert`,e)})}};customElements.define(`sl-sidebar-pane`,e);</script><sl-sidebar-pane popover id="starlight__sidebar" class="sidebar-pane" data-astro-cid-yntsjkba="true"><div class="sidebar-content sl-flex" data-astro-cid-yntsjkba><sl-sidebar-state-persist data-hash="026l444" data-astro-cid-ipdry5cl="true"><script aria-hidden="true">
+		(() => {
+			try {
+				if (!matchMedia('(min-width: 50em)').matches) return;
+				/** @type {HTMLElement | null} */
+				const target = document.querySelector('sl-sidebar-state-persist');
+				const state = JSON.parse(sessionStorage.getItem('sl-sidebar-state') || '0');
+				if (!target || !state || target.dataset.hash !== state.hash) return;
+				window._starlightScrollRestore = state.scroll;
+				customElements.define(
+					'sl-sidebar-restore',
+					class SidebarRestore extends HTMLElement {
+						connectedCallback() {
+							try {
+								const idx = parseInt(this.dataset.index || '');
+								const details = this.closest('details');
+								if (details && typeof state.open[idx] === 'boolean') details.open = state.open[idx];
+							} catch {}
+						}
+					}
+				);
+			} catch {}
+		})();
+	</script><ul class="top-level" data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><details open data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>Learn</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="0"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/Meridian_Web/docs/learn/introduction/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>What is Meridian</span></a></li><li data-astro-cid-rmhv4bp6><a href="/Meridian_Web/docs/learn/installation/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Install</span></a></li><li data-astro-cid-rmhv4bp6><a href="/Meridian_Web/docs/learn/quick-start/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Quick start</span></a></li><li data-astro-cid-rmhv4bp6><a href="/Meridian_Web/docs/learn/concepts/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Core concepts</span></a></li><li data-astro-cid-rmhv4bp6><details open data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>Tutorials</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="1"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/Meridian_Web/docs/learn/tutorials/first-person/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>First-person controller</span></a></li><li data-astro-cid-rmhv4bp6><a href="/Meridian_Web/docs/learn/tutorials/main-menu/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Main menu</span></a></li></ul></details></li></ul></details></li><li data-astro-cid-rmhv4bp6><details open data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>Manual</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="2"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><details data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>Project and export</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="3"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/Meridian_Web/docs/manual/project-and-export/export-pipeline/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Export pipeline</span></a></li><li data-astro-cid-rmhv4bp6><a href="/Meridian_Web/docs/manual/project-and-export/assets/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Assets</span></a></li></ul></details></li><li data-astro-cid-rmhv4bp6><details data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>Objects</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="4"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/Meridian_Web/docs/manual/objects/per-object-settings/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Per-object settings</span></a></li></ul></details></li><li data-astro-cid-rmhv4bp6><details data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>Materials and shaders</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="5"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/Meridian_Web/docs/manual/materials-and-shaders/materials-and-shaders/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Materials and shaders</span></a></li><li data-astro-cid-rmhv4bp6><a href="/Meridian_Web/docs/manual/materials-and-shaders/splat-materials/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Splat materials</span></a></li><li data-astro-cid-rmhv4bp6><a href="/Meridian_Web/docs/manual/materials-and-shaders/video-textures/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Video textures</span></a></li></ul></details></li><li data-astro-cid-rmhv4bp6><details data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>Lighting</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="6"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/Meridian_Web/docs/manual/lighting/lightmaps/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Lightmaps</span></a></li></ul></details></li><li data-astro-cid-rmhv4bp6><details data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>Environment and rendering</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="7"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/Meridian_Web/docs/manual/environment-and-rendering/environment/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Environment</span></a></li><li data-astro-cid-rmhv4bp6><a href="/Meridian_Web/docs/manual/environment-and-rendering/rendering-settings/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Rendering settings</span></a></li><li data-astro-cid-rmhv4bp6><a href="/Meridian_Web/docs/manual/environment-and-rendering/post-processing/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Post-processing</span></a></li></ul></details></li><li data-astro-cid-rmhv4bp6><details open data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>Logic</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="8"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/Meridian_Web/docs/manual/logic/logic-nodes/" aria-current="page" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Visual logic nodes</span></a></li><li data-astro-cid-rmhv4bp6><a href="/Meridian_Web/docs/manual/logic/input-map/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Input map</span></a></li></ul></details></li><li data-astro-cid-rmhv4bp6><details data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>UI</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="9"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/Meridian_Web/docs/manual/ui/ui-layouts/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>UI layouts</span></a></li><li data-astro-cid-rmhv4bp6><a href="/Meridian_Web/docs/manual/ui/ui-designer/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>UI Designer</span></a></li></ul></details></li><li data-astro-cid-rmhv4bp6><details data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>XR</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="10"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/Meridian_Web/docs/manual/xr/xr/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>XR (VR headsets)</span></a></li></ul></details></li><li data-astro-cid-rmhv4bp6><details data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>LiveLink</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="11"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/Meridian_Web/docs/manual/livelink/livelink/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>LiveLink</span></a></li></ul></details></li><li data-astro-cid-rmhv4bp6><details data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>Output</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="12"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/Meridian_Web/docs/manual/output/screenshots/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Screenshots</span></a></li><li data-astro-cid-rmhv4bp6><a href="/Meridian_Web/docs/manual/output/publishing/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Publishing</span></a></li></ul></details></li></ul></details></li><li data-astro-cid-rmhv4bp6><details data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>Reference</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="13"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/Meridian_Web/docs/reference/logic-nodes/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>TODO</span></a></li><li data-astro-cid-rmhv4bp6><a href="/Meridian_Web/docs/reference/logic-nodes-index/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Meridian Logic Nodes — Reference Guide</span></a></li><li data-astro-cid-rmhv4bp6><a href="/Meridian_Web/docs/reference/bundled-plugins/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Bundled Plugins</span></a></li></ul></details></li><li data-astro-cid-rmhv4bp6><details open data-astro-cid-rmhv4bp6><summary data-astro-cid-rmhv4bp6><span class="group-label" data-astro-cid-rmhv4bp6><span class="large" data-astro-cid-rmhv4bp6>Help</span></span><svg class="caret" data-astro-cid-rmhv4bp6="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.25rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></summary><sl-sidebar-restore data-index="14"></sl-sidebar-restore><ul data-astro-cid-rmhv4bp6><li data-astro-cid-rmhv4bp6><a href="/Meridian_Web/docs/help/troubleshooting/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Troubleshooting</span></a></li><li data-astro-cid-rmhv4bp6><a href="/Meridian_Web/docs/help/contributing/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Contributing</span></a></li><li data-astro-cid-rmhv4bp6><a href="/Meridian_Web/docs/help/operator-modules/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Operator modules</span></a></li><li data-astro-cid-rmhv4bp6><a href="/Meridian_Web/docs/help/site-components/" data-astro-cid-rmhv4bp6><span data-astro-cid-rmhv4bp6>Site components</span></a></li></ul></details></li></ul><script aria-hidden="true">
+		(() => {
+			const scroller = document.getElementById('starlight__sidebar');
+			if (!window._starlightScrollRestore || !scroller) return;
+			scroller.scrollTop = window._starlightScrollRestore;
+			delete window._starlightScrollRestore;
+		})();
+	</script></sl-sidebar-state-persist><div class="md:sl-hidden"><div class="mobile-preferences sl-flex" data-astro-cid-p4azlveh><div class="social-icons" data-astro-cid-p4azlveh><nav class="mx-nav" aria-label="Meridian" data-astro-cid-3i77q2k6><a href="https://naxela.github.io/Meridian_Web/#features" data-astro-cid-3i77q2k6>Features</a><a href="https://naxela.github.io/Meridian_Web/#showcase" data-astro-cid-3i77q2k6>Showcase</a><a href="https://patreon.com/naxela" target="_blank" rel="noopener" data-astro-cid-3i77q2k6>Support</a><a href="https://naxela.github.io/Meridian_Web/#download" class="mx-btn-small" data-astro-cid-3i77q2k6>Download</a></nav></div></div></div></div></sl-sidebar-pane></nav><div class="main-frame" data-astro-cid-yntsjkba><script type="module">var e=document.getElementById(`starlight__sidebar`),t=e?.querySelector(`sl-sidebar-state-persist`),n=`sl-sidebar-state`,r=()=>{let r=[],i=t?.dataset.hash||``;try{let e=sessionStorage.getItem(n),t=JSON.parse(e||`{}`);Array.isArray(t.open)&&t.hash===i&&(r=t.open)}catch{}return{hash:i,open:r,scroll:e?.scrollTop||0}},i=e=>{try{sessionStorage.setItem(n,JSON.stringify(e))}catch{}},a=()=>i(r()),o=(e,t)=>{let n=r();n.open[t]=e,i(n)};t?.addEventListener(`click`,e=>{if(!(e.target instanceof Element))return;let t=e.target.closest(`summary`)?.closest(`details`);if(!t)return;let n=t.querySelector(`sl-sidebar-restore`),r=parseInt(n?.dataset.index||``);isNaN(r)||o(!t.open,r)}),addEventListener(`visibilitychange`,()=>{document.visibilityState===`hidden`&&a()});</script><div class="lg:sl-flex" data-astro-cid-lrzkfocr><aside class="right-sidebar-container print:hidden" data-astro-cid-lrzkfocr><div class="right-sidebar" data-astro-cid-lrzkfocr><div class="lg:sl-hidden" data-astro-cid-qok35upx><mobile-starlight-toc data-min-h="2" data-max-h="3" data-astro-cid-66cqc7ze="true"><nav aria-labelledby="starlight__on-this-page--mobile" data-astro-cid-66cqc7ze><details id="starlight__mobile-toc" data-astro-cid-66cqc7ze><summary id="starlight__on-this-page--mobile" class="sl-flex" data-astro-cid-66cqc7ze><span class="toggle sl-flex" data-astro-cid-66cqc7ze>On this page<svg class="caret" data-astro-cid-66cqc7ze="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></span><span class="display-current" data-astro-cid-66cqc7ze></span></summary><div class="dropdown" data-astro-cid-66cqc7ze><ul class="isMobile" style="--depth: 0;" data-astro-cid-jugkfwgx><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#_top" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Overview</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#make-a-tree-and-attach-it" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Make a tree and attach it</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#kinds-of-nodes" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Kinds of nodes</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#socket-colours" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Socket colours</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#the-add-menu" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>The Add menu</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#variables" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Variables</span></a><ul class="isMobile" style="--depth: 1;" data-astro-cid-jugkfwgx><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#local-variables" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Local variables</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#parameters" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Parameters</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#global-variables" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Global variables</span></a></li></ul></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#what-compiling-does" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>What compiling does</span></a><ul class="isMobile" style="--depth: 1;" data-astro-cid-jugkfwgx><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#several-trees-on-one-object" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Several trees on one object</span></a></li></ul></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#muting-nodes" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Muting nodes</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#reroutes" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Reroutes</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#tools" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Tools</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#things-to-watch-for" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Things to watch for</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#related" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Related</span></a></li></ul></div></details></nav></mobile-starlight-toc><script type="module" src="/Meridian_Web/docs/_astro/MobileTableOfContents.astro_astro_type_script_index_0_lang.C3fM4Kra.js"></script></div><div class="right-sidebar-panel sl-hidden lg:sl-block" data-astro-cid-qok35upx><div class="sl-container" data-astro-cid-qok35upx><starlight-toc data-min-h="2" data-max-h="3"><nav aria-labelledby="starlight__on-this-page"><h2 id="starlight__on-this-page">On this page</h2><ul style="--depth: 0;" data-astro-cid-jugkfwgx><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#_top" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Overview</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#make-a-tree-and-attach-it" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Make a tree and attach it</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#kinds-of-nodes" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Kinds of nodes</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#socket-colours" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Socket colours</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#the-add-menu" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>The Add menu</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#variables" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Variables</span></a><ul style="--depth: 1;" data-astro-cid-jugkfwgx><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#local-variables" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Local variables</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#parameters" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Parameters</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#global-variables" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Global variables</span></a></li></ul></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#what-compiling-does" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>What compiling does</span></a><ul style="--depth: 1;" data-astro-cid-jugkfwgx><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#several-trees-on-one-object" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Several trees on one object</span></a></li></ul></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#muting-nodes" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Muting nodes</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#reroutes" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Reroutes</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#tools" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Tools</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#things-to-watch-for" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Things to watch for</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#related" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Related</span></a></li></ul></nav></starlight-toc><script type="module" src="/Meridian_Web/docs/_astro/TableOfContents.astro_astro_type_script_index_0_lang.BpJaGz7G.js"></script></div></div></div></aside><div class="main-pane" data-astro-cid-lrzkfocr><main data-pagefind-body lang="en" dir="ltr" data-astro-cid-g5ptsecz><div class="content-panel" data-astro-cid-a7po4psb><div class="sl-container" data-astro-cid-a7po4psb><h1 id="_top" data-astro-cid-bebwqqxs>Visual logic nodes</h1></div></div><div class="content-panel" data-astro-cid-a7po4psb><div class="sl-container" data-astro-cid-a7po4psb><div class="sl-markdown-content">
+
+<p>Build game logic with nodes instead of code. Each logic tree compiles to a GDScript file when you Compile, so the game runs plain GDScript and you can read what your nodes became.</p>
+<div class="mx-badges not-content" role="list" data-astro-cid-slt3mjpw><span role="listitem" class="mx-badge" data-astro-cid-slt3mjpw>Since 3.0</span><span role="listitem" class="mx-badge mx-badge--blender" data-astro-cid-slt3mjpw>Blender</span><span role="listitem" class="mx-badge mx-badge--godot" data-astro-cid-slt3mjpw>Godot</span></div>
+<p><img src="/Meridian_Web/docs/_astro/logic_editor.CoS_Df8a_167geX.webp" alt="The Meridian Logic editor with a tree called Audio. On Input feeds two Key Pressed nodes, for M and N. Pressing M sends the event Switch1_Open and plays audio from the object Pling; pressing N sends Switch1_Close. The sidebar’s Meridian tab shows the Tools panel and the Local Variables and Global Variables lists." loading="lazy" decoding="async" width="969" height="600"></p>
+<div class="sl-heading-wrapper level-h2"><h2 id="make-a-tree-and-attach-it">Make a tree and attach it</h2><a class="sl-anchor-link" href="#make-a-tree-and-attach-it"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Make a tree and attach it”</span></a></div>
+<ol>
+<li>Switch any area to the <strong>Meridian Logic</strong> editor with the editor-type menu in its top-left corner.</li>
+<li>Click <strong>New</strong> in the header. Rename the tree to something you’ll recognise, such as <code dir="auto">DoorLogic</code>.</li>
+<li>Add nodes with <strong>Shift+A</strong> and wire them up.</li>
+<li>Select the object that should run the logic. In <strong>Object Properties &gt; Meridian - Godot Export &gt; Scripts</strong>, click <strong>+</strong>, set <strong>Type</strong> to <strong>Visual Logic</strong>, and pick the tree.</li>
+<li>Compile.</li>
+</ol>
+<p>One tree can be attached to many objects. Each object runs its own copy, and <code dir="auto">Self</code> is that object.</p>
+<p>The <a href="../../../learn/tutorials/first-person/">first-person tutorial</a> builds a tree step by step.</p>
+<div class="sl-heading-wrapper level-h2"><h2 id="kinds-of-nodes">Kinds of nodes</h2><a class="sl-anchor-link" href="#kinds-of-nodes"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Kinds of nodes”</span></a></div>
+<p><img src="/Meridian_Web/docs/_astro/logic_node_kinds.LINIWdSY_Z1QSlGE.webp" alt="A small logic tree. On Process, an entry node, starts a white execution wire through Rotate, a statement node. Get Delta, a value node, feeds Rotate’s angle input through a grey Float wire." loading="lazy" decoding="async" width="1390" height="520"></p>
+<table>
+<thead>
+<tr>
+<th>Kind</th>
+<th>Sockets</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Entry</strong></td>
+<td>Execution out only</td>
+<td>Where running starts. Each becomes a Godot function: <strong>On Ready</strong> → <code dir="auto">_ready()</code>, <strong>On Process</strong> → <code dir="auto">_process(delta)</code>, <strong>On Body Entered</strong> → a signal callback.</td>
+</tr>
+<tr>
+<td><strong>Statement</strong></td>
+<td>Execution in and out</td>
+<td>Does something: sets a position, plays a sound, shows a label. Runs in the order the white wires go.</td>
+</tr>
+<tr>
+<td><strong>Value</strong></td>
+<td>No execution sockets</td>
+<td>Gives a value: a number, the result of a sum, a node reference. Runs when a statement needs it.</td>
+</tr>
+</tbody>
+</table>
+<p>The white wires are execution: the order things happen. Coloured wires carry values.</p>
+<div class="sl-heading-wrapper level-h2"><h2 id="socket-colours">Socket colours</h2><a class="sl-anchor-link" href="#socket-colours"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Socket colours”</span></a></div>
+<table>
+<thead>
+<tr>
+<th>Colour</th>
+<th>Type</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>White</td>
+<td>Execution</td>
+</tr>
+<tr>
+<td>Grey</td>
+<td>Float</td>
+</tr>
+<tr>
+<td>Dark blue</td>
+<td>Int</td>
+</tr>
+<tr>
+<td>Pink</td>
+<td>Bool</td>
+</tr>
+<tr>
+<td>Green</td>
+<td>String</td>
+</tr>
+<tr>
+<td>Teal-green</td>
+<td>Vector2</td>
+</tr>
+<tr>
+<td>Purple</td>
+<td>Vector3</td>
+</tr>
+<tr>
+<td>Lavender</td>
+<td>Color</td>
+</tr>
+<tr>
+<td>Orange</td>
+<td>NodePath</td>
+</tr>
+<tr>
+<td>Red</td>
+<td>Object reference</td>
+</tr>
+<tr>
+<td>Cyan</td>
+<td>Array</td>
+</tr>
+<tr>
+<td>Golden yellow</td>
+<td>Dictionary</td>
+</tr>
+<tr>
+<td>Amber</td>
+<td>Input event</td>
+</tr>
+</tbody>
+</table>
+<div class="sl-heading-wrapper level-h2"><h2 id="the-add-menu">The Add menu</h2><a class="sl-anchor-link" href="#the-add-menu"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “The Add menu”</span></a></div>
+<p><strong>Shift+A</strong> has one submenu per category, most of them split further. There are about 450 nodes:</p>
+<table>
+<thead>
+<tr>
+<th>Category</th>
+<th>Contents</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Animation</strong></td>
+<td>Playback: play, queue, seek, speed. Tree: AnimationTree parameters and state machine travel.</td>
+</tr>
+<tr>
+<td><strong>Application</strong></td>
+<td>Quit, window mode and size, window title, Take High-Res Screenshot</td>
+</tr>
+<tr>
+<td><strong>Array</strong></td>
+<td>Create, get, set, append, erase, has, size, join, clear</td>
+</tr>
+<tr>
+<td><strong>Audio</strong></td>
+<td>Playback: play, stop, seek, loop, pause. Properties: volume, pitch, bus, distance, panning.</td>
+</tr>
+<tr>
+<td><strong>Data</strong></td>
+<td>Load JSON, Get Key, Has Key</td>
+</tr>
+<tr>
+<td><strong>Entry</strong></td>
+<td>Lifecycle (On Ready, On Process, On Physics Process, On Exit Tree), Input (On Input, On Unhandled Input), Physics (body and area entered and exited), UI (button pressed, toggled, value and text changed and more)</td>
+</tr>
+<tr>
+<td><strong>Event</strong></td>
+<td>Send Event, Listen Event</td>
+</tr>
+<tr>
+<td><strong>Flow</strong></td>
+<td>Branch, Switch, Sequence, Merge, For Loop, While Loop, Print, Run Script</td>
+</tr>
+<tr>
+<td><strong>Group</strong></td>
+<td>Add to and remove from group, Call Group, Get Nodes In Group</td>
+</tr>
+<tr>
+<td><strong>Input</strong></td>
+<td>Actions (pressed, just pressed, strength, axis, vector), keyboard, mouse (position, relative motion, buttons, mouse mode), gamepad, XR controllers, input event checks</td>
+</tr>
+<tr>
+<td><strong>Logic</strong></td>
+<td>Equal, Not Equal, Greater Than, Less Than, And, Or, Not</td>
+</tr>
+<tr>
+<td><strong>Math</strong></td>
+<td>Basic arithmetic, rounding, Clamp, Min, Max, Wrap, Lerp, Move Toward, Remap, trigonometry, random numbers</td>
+</tr>
+<tr>
+<td><strong>Object</strong></td>
+<td>Scene tree (get, create, free, reparent nodes), visibility, active camera, materials, environment glow and tonemap</td>
+</tr>
+<tr>
+<td><strong>Physics</strong></td>
+<td>RigidBody forces, impulses and velocities; Raycast Mouse</td>
+</tr>
+<tr>
+<td><strong>Project</strong></td>
+<td>Change Scene, Reload Scene, pause, FPS cap, physics tick rate</td>
+</tr>
+<tr>
+<td><strong>Scene</strong></td>
+<td>Load Scene, On Scene Changed, On Scene Ready. See <a href="../../project-and-export/export-pipeline/#exporting-several-scenes">Exporting several scenes</a>.</td>
+</tr>
+<tr>
+<td><strong>String</strong></td>
+<td>Join, split, find, replace, case, conversion to and from numbers</td>
+</tr>
+<tr>
+<td><strong>Time</strong></td>
+<td>Get Delta, engine and system time, Wait, Await Next Frame, Set Time Scale</td>
+</tr>
+<tr>
+<td><strong>Transform</strong></td>
+<td>Get and set position, rotation and scale (local and global), Translate, Rotate, Look At</td>
+</tr>
+<tr>
+<td><strong>Tween</strong></td>
+<td>Ease, Smoothstep, Inverse Lerp, Tween Alpha</td>
+</tr>
+<tr>
+<td><strong>UI</strong></td>
+<td>Around 150 nodes for buttons, labels, text fields, lists, sliders, popups, containers, themes and <a href="../../ui/ui-layouts/">UI layouts</a></td>
+</tr>
+<tr>
+<td><strong>Value</strong></td>
+<td>Constants (Float, Int, Bool, String, vectors, Color), Make and Split Vector and Color, Self, Get Node</td>
+</tr>
+<tr>
+<td><strong>Vector</strong></td>
+<td>Vector2 and Vector3 maths: split, add, scale, dot, cross, length, normalize, distance, lerp, reflect and more</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Frame</strong> and <strong>Reroute</strong> are at the bottom of the menu.</p>
+<p>The <a href="../../../reference/logic-nodes/">logic node reference</a> describes every node.</p>
+<div class="sl-heading-wrapper level-h2"><h2 id="variables">Variables</h2><a class="sl-anchor-link" href="#variables"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Variables”</span></a></div>
+<p>The editor’s sidebar (<strong>N</strong>) has a <strong>Meridian</strong> tab with the variable lists.</p>
+<div class="sl-heading-wrapper level-h3"><h3 id="local-variables">Local variables</h3><a class="sl-anchor-link" href="#local-variables"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Local variables”</span></a></div>
+<p><strong>Local Variables</strong> belong to the tree. Click <strong>+</strong>, name the variable, and pick a type: Float, Int, Bool, String, Vector2, Vector3, Dict or Array. The value field is its starting value.</p>
+<p>Each row has two arrow buttons that add a <strong>Get Variable</strong> or <strong>Set Variable</strong> node for it. These nodes aren’t in the Add menu. Renaming a variable updates its nodes.</p>
+<p>Every object that runs the tree has its own copy of the variables.</p>
+<div class="sl-heading-wrapper level-h3"><h3 id="parameters">Parameters</h3><a class="sl-anchor-link" href="#parameters"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Parameters”</span></a></div>
+<p>Click the pin icon at the start of a row to make the variable a <strong>Parameter</strong>. It becomes an <code dir="auto">@export var</code> in the script, and every object that uses the tree gets a field for it in <strong>Object Properties &gt; Meridian - Godot Export &gt; Script Parameters</strong>. Give a door tree a <code dir="auto">speed</code> parameter, and each door can open at its own speed.</p>
+<div class="sl-heading-wrapper level-h3"><h3 id="global-variables">Global variables</h3><a class="sl-anchor-link" href="#global-variables"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Global variables”</span></a></div>
+<p><strong>Global Variables</strong> belong to the scene and are shared by every tree. They compile to an autoload, <code dir="auto">MeridianGlobals</code>, so a score set by one object can be read by another. Add <strong>Get Global Variable</strong> and <strong>Set Global Variable</strong> nodes with the arrow buttons, as for local variables.</p>
+<div class="sl-heading-wrapper level-h2"><h2 id="what-compiling-does">What compiling does</h2><a class="sl-anchor-link" href="#what-compiling-does"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “What compiling does”</span></a></div>
+<p>On Compile, Meridian compiles the trees attached to each object to <code dir="auto">scripts/&lt;TreeName&gt;.gd</code> in the Godot project and attaches the script to the object’s node in the scene.</p>
+<ul>
+<li>Entry nodes of the same kind share one function: two <strong>On Process</strong> nodes both run in <code dir="auto">_process()</code>.</li>
+<li>Values are worked out where they’re used, by following the coloured wires back.</li>
+<li>Frames and reroutes are only for layout and don’t change the script.</li>
+</ul>
+<p>Open the <code dir="auto">.gd</code> file in Godot to see what your nodes became. Turn on <strong>Debug</strong> under the Compile button to also print each compiled script to the console.</p>
+<div class="sl-heading-wrapper level-h3"><h3 id="several-trees-on-one-object">Several trees on one object</h3><a class="sl-anchor-link" href="#several-trees-on-one-object"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Several trees on one object”</span></a></div>
+<p><img src="/Meridian_Web/docs/_astro/logic_compile.3Ydg3s2E_ZWGyHj.webp" alt="Two logic trees on one object, compiled into one script. The object Door has two Visual Logic entries, DoorInput and DoorFx. DoorInput has an On Process node driving Rotate, whose Angle comes from the speed variable, a Parameter. DoorFx has an On Process node driving Translate, and a variable called open. Compile writes scripts/DoorInput_DoorFx.gd: extends Node3D, @export var speed, var open, and one _process function that calls rotate and then translate." loading="lazy" decoding="async" width="1600" height="600"></p>
+<p>Godot allows one script per node. If every entry in an object’s <strong>Scripts</strong> list is Visual Logic, <strong>+</strong> stays available, so you can split the logic into trees, for example one for input and one for effects. They’re merged into one file named after all of them, such as <code dir="auto">Input_Effects.gd</code>. Entry nodes of the same kind across the trees share one function, and every tree’s parameters show up on the object.</p>
+<aside class="mx-callout mx-callout--caution" data-callout="caution" aria-label="Caution" data-astro-cid-q2ml7llr><p class="mx-callout__label" data-astro-cid-q2ml7llr>Caution</p><div class="mx-callout__body" data-astro-cid-q2ml7llr><p>Two trees on one object can’t have a variable or signal callback with the same name. Meridian warns in the console, and Godot reports the duplicate when the script loads. Rename one of them.</p></div></aside>
+<p>A GDScript can’t share an object with Visual Logic trees. To use your own code from a tree, write a small script with a <code dir="auto">run(args)</code> function and call it with <strong>Run Script</strong> (Flow &gt; Scripting). Its return values come out of the node’s Result sockets.</p>
+<div class="sl-heading-wrapper level-h2"><h2 id="muting-nodes">Muting nodes</h2><a class="sl-anchor-link" href="#muting-nodes"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Muting nodes”</span></a></div>
+<p>Press <strong>M</strong> to mute a node. Useful for switching something off without deleting it.</p>
+<table>
+<thead>
+<tr>
+<th>Muted node</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Entry</td>
+<td>The whole function is left out.</td>
+</tr>
+<tr>
+<td>Statement</td>
+<td>Skipped; the chain carries on after it.</td>
+</tr>
+<tr>
+<td>Branch or For Loop</td>
+<td>The whole block is skipped. After a Branch the chain stops; after a For Loop it carries on from <strong>Done</strong>.</td>
+</tr>
+<tr>
+<td>Value</td>
+<td>Gives <code dir="auto">null</code>, which can make the node that uses it fail. Mute the statement that uses it instead.</td>
+</tr>
+</tbody>
+</table>
+<div class="sl-heading-wrapper level-h2"><h2 id="reroutes">Reroutes</h2><a class="sl-anchor-link" href="#reroutes"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Reroutes”</span></a></div>
+<p>Add a reroute from <strong>Shift+A &gt; Reroute</strong>, or with Blender’s <strong>Shift+right-drag</strong> across a wire. It takes the type of the wire through it, so both sides keep the right colour. It works on execution wires and value wires.</p>
+<p>A reroute tints itself to match its wire. To pick a colour yourself, select it, open the sidebar’s <strong>Node</strong> tab, turn off <strong>Auto Colour</strong> and choose one. Type a <strong>Label</strong> to name the route.</p>
+<p>Blender’s own reroute (from Shift+right-drag, or in older files) can’t carry a type colour, so Meridian swaps it for its own straight away. To stop that, turn off <strong>Auto-Convert Reroutes</strong> in <strong>Preferences &gt; Add-ons &gt; Meridian</strong>, and convert by hand with <strong>Tools &gt; Convert Built-in Reroutes</strong> in the sidebar.</p>
+<div class="sl-heading-wrapper level-h2"><h2 id="tools">Tools</h2><a class="sl-anchor-link" href="#tools"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Tools”</span></a></div>
+<p>The <strong>Tools</strong> panel in the sidebar’s Meridian tab has:</p>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Copy Tree as JSON</strong> / <strong>Import Tree from JSON</strong></td>
+<td>Copy a tree to the clipboard as text, and build one from it. Use it to share a tree or move it to another file.</td>
+</tr>
+<tr>
+<td><strong>Align Selected</strong></td>
+<td>Lines up the selected nodes’ left edges, centres, right edges, tops or bottoms.</td>
+</tr>
+<tr>
+<td><strong>Distribute Horizontally</strong> / <strong>Vertically</strong></td>
+<td>Spaces three or more selected nodes evenly between the outermost two. Press <strong>F9</strong> afterwards to set an exact <strong>Gap</strong>.</td>
+</tr>
+<tr>
+<td><strong>Convert Built-in Reroutes</strong></td>
+<td>Swaps Blender reroutes in the tree for Meridian ones.</td>
+</tr>
+</tbody>
+</table>
+<p>Nodes inside a frame align correctly; the frames themselves are left alone.</p>
+<div class="sl-heading-wrapper level-h2"><h2 id="things-to-watch-for">Things to watch for</h2><a class="sl-anchor-link" href="#things-to-watch-for"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Things to watch for”</span></a></div>
+<ul>
+<li><strong>While Loop</strong> runs to the end within one frame. If its condition never turns false, the game freezes. For anything that should happen over time, use <strong>On Process</strong> with a variable, or <strong>Wait</strong>.</li>
+<li>If a tree compiles but nothing happens, check the object’s <strong>Scripts</strong> entry has the tree and <strong>Type</strong> set to <strong>Visual Logic</strong>, and look for errors in the Godot output.</li>
+</ul>
+<div class="sl-heading-wrapper level-h2"><h2 id="related">Related</h2><a class="sl-anchor-link" href="#related"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Related”</span></a></div>
+<ul>
+<li><a href="../../../reference/logic-nodes/">Logic node reference</a></li>
+<li><a href="../../../learn/tutorials/first-person/">First-person tutorial</a> and <a href="../../../learn/tutorials/main-menu/">main menu tutorial</a></li>
+<li><a href="../../ui/ui-layouts/">UI layouts</a></li>
+<li><a href="../input-map/">Input map</a>: the actions the Action nodes read</li>
+<li><a href="../../objects/per-object-settings/#scripts">Per-object settings</a></li>
+</ul></div><footer class="sl-flex" data-astro-cid-ddtxxk7k><div class="meta sl-flex" data-astro-cid-ddtxxk7k></div><div class="pagination-links print:hidden" dir="ltr" data-astro-cid-b5raizh3><a href="/Meridian_Web/docs/manual/environment-and-rendering/post-processing/" rel="prev" data-astro-cid-b5raizh3><svg data-astro-cid-b5raizh3="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.5rem;" data-astro-cid-hkc32dio><path d="M17 11H9.41l3.3-3.29a1.004 1.004 0 1 0-1.42-1.42l-5 5a1 1 0 0 0-.21.33 1 1 0 0 0 0 .76 1 1 0 0 0 .21.33l5 5a1.002 1.002 0 0 0 1.639-.325 1 1 0 0 0-.219-1.095L9.41 13H17a1 1 0 0 0 0-2Z"/></svg><span data-astro-cid-b5raizh3>Previous<br data-astro-cid-b5raizh3><span class="link-title" data-astro-cid-b5raizh3>Post-processing</span></span></a><a href="/Meridian_Web/docs/manual/logic/input-map/" rel="next" data-astro-cid-b5raizh3><svg data-astro-cid-b5raizh3="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.5rem;" data-astro-cid-hkc32dio><path d="M17.92 11.62a1.001 1.001 0 0 0-.21-.33l-5-5a1.003 1.003 0 1 0-1.42 1.42l3.3 3.29H7a1 1 0 0 0 0 2h7.59l-3.3 3.29a1.002 1.002 0 0 0 .325 1.639 1 1 0 0 0 1.095-.219l5-5a1 1 0 0 0 .21-.33 1 1 0 0 0 0-.76Z"/></svg><span data-astro-cid-b5raizh3>Next<br data-astro-cid-b5raizh3><span class="link-title" data-astro-cid-b5raizh3>Input map</span></span></a></div></footer><div class="mx-footer not-content" data-astro-cid-ft5hcqwl><div class="mx-footer-row" data-astro-cid-ft5hcqwl><img src="/Meridian_Web/docs/_astro/meridian-wordmark.BRjmGEaD_1E10rp.webp" alt="Meridian" data-astro-cid-ft5hcqwl="true" loading="lazy" decoding="async" width="226" height="32" class="mx-footer-logo"><div class="mx-footer-links" data-astro-cid-ft5hcqwl><a href="https://github.com/Naxela/Meridian" data-astro-cid-ft5hcqwl>Github</a><a href="https://naxela.github.io/Meridian_Web/" data-astro-cid-ft5hcqwl>Home</a><a href="https://patreon.com/naxela" target="_blank" rel="noopener" data-astro-cid-ft5hcqwl>Support on Patreon</a><a href="https://bsky.app/profile/naxelakleemann.bsky.social" data-astro-cid-ft5hcqwl>Bluesky</a></div></div><p class="mx-footer-bottom" data-astro-cid-ft5hcqwl>&copy; 2026 Meridian Contributors. All rights reserved.</p></div></div></div></main></div></div></div></div></body></html>
